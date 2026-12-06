@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한 단어씩 크게</title>
+<style>
+/* 색은 아래 변수만 바꾸면 됩니다 */
+:root { --mk-accent:#2F5BFF;--mk-on-accent:#fff;--mk-ink:#1B1E26;--mk-on-ink:#fff;--mk-ink-soft:#8A90A0;--mk-bubble:#E3E7F0;--mk-danger:#E5484D;--mk-success:#1F9D55;--mk-skel-a:#E0E4EC;--mk-skel-b:#F4F5F8;--mk-warn:#D99A00;--mk-surface:#fff;--mk-line:#DCE0EA;--mk-stage:#ECEEF4; }
+@media (prefers-color-scheme: dark) { :root { --mk-accent:#7B96FF;--mk-on-accent:#0E1015;--mk-ink:#E8EAF0;--mk-on-ink:#11131A;--mk-ink-soft:#8C93A5;--mk-bubble:#2A2F3D;--mk-danger:#FF6B70;--mk-success:#3DD68C;--mk-skel-a:#242938;--mk-skel-b:#313849;--mk-warn:#F5C04A;--mk-surface:#161922;--mk-line:#2A2F3C;--mk-stage:#1D212C; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--mk-stage); color: var(--mk-ink); font-family: system-ui, sans-serif; }
+
+/* 한 단어씩 크게 · 단어당 0.45s · scale 1.4→1 · 화면 가운데 */
+.mk-cap-pop { position: relative; width: 224px; height: 126px; border-radius: 10px; overflow: hidden; background: radial-gradient(circle at 70% 30%, #5B6C8F 0, transparent 55%), linear-gradient(160deg, #2B3550, #12161F 70%); font-family: system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+.mk-cap-pop { display: grid; place-items: center; }
+.mk-cap-pop span { grid-area: 1 / 1; color: #fff; font: 900 30px/1 system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; -webkit-text-stroke: 4px #000; paint-order: stroke fill; opacity: 0; animation: mk-cap-pop 1.8s infinite; }
+.mk-cap-pop span:nth-child(2) { animation-delay: .45s; }
+.mk-cap-pop span:nth-child(3) { animation-delay: .9s; color: #FFD43B; }
+.mk-cap-pop span:nth-child(4) { animation-delay: 1.35s; }
+@keyframes mk-cap-pop { 0% { opacity: 1; transform: scale(1.4); } 6% { transform: scale(1); } 24.9% { opacity: 1; } 25%, 100% { opacity: 0; } }
+</style>
+</head>
+<body>
+<div class="mk-cap-pop"><span>3초</span><span>만에</span><span>끝내는</span><span>방법</span></div>
+</body>
+</html>

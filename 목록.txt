@@ -1,5 +1,5 @@
-프론트 모션 키트 325종
-로딩 36 · 채팅 15 · 피드백 22 · 폼 7 · 버튼·호버 18 · 호버 장식 10 · 텍스트 28 · 주목 21 · 흔들기 9 · 전환 25 · 퇴장 10 · 스크롤 8 · 내비 6 · 아이콘 16 · 일러스트 13 · 차트 21 · 배경 15 · 3D 10 · 마키 5 · 글로우 5 · 파티클 5 · JS 20
+프론트 모션 키트 338종
+로딩 36 · 채팅 15 · 피드백 22 · 폼 7 · 버튼·호버 18 · 호버 장식 10 · 텍스트 28 · 주목 21 · 흔들기 9 · 전환 25 · 퇴장 10 · 스크롤 8 · 내비 6 · 아이콘 16 · 일러스트 13 · 차트 21 · 배경 15 · 3D 10 · 마키 5 · 글로우 5 · 파티클 5 · 자막 13 · JS 20
 index.html = 전체 갤러리, motions/ = 하나씩 따로 연 파일
 
 - 001-spin.html  [로딩] 회전 링 — 버튼 안, 페이지 첫 진입
@@ -307,23 +307,36 @@ index.html = 전체 갤러리, motions/ = 하나씩 따로 연 파일
 - 303-x-sparkle.html  [파티클] 반짝이 — 새 기능 표시, 별점·보상
 - 304-x-orbit.html  [파티클] 도는 아이콘 궤도 — 연동 서비스 소개, 허브 그림
 - 305-x-snow.html  [파티클] 내리는 눈·비 — 시즌 배경, 날씨 카드
-- 306-js-scroll-reveal.html  [JS] 스크롤 등장 — 목록·섹션이 화면에 들어올 때
-- 307-js-scroll-progress.html  [JS] 읽기 진행 바 — 긴 글·약관·상세 페이지
-- 308-js-sticky-shrink.html  [JS] 줄어드는 헤더 — 스크롤 시 상단 헤더 축소
-- 309-js-cursor.html  [JS] 따라오는 커서 — 포트폴리오·브랜드 사이트
-- 310-js-trail.html  [JS] 마우스 꼬리 — 이벤트 페이지 장식
-- 311-js-magnet.html  [JS] 자석 버튼 — 핵심 CTA
-- 312-js-tilt.html  [JS] 따라 기우는 카드 — 멤버십·상품 카드
-- 313-js-spotlight.html  [JS] 따라오는 조명 — 어두운 히어로·이벤트 배너
-- 314-js-ripple-pos.html  [JS] 누른 자리 물결 — 버튼·리스트 터치 반응
-- 315-js-scramble.html  [JS] 글자 뒤섞였다 맞춰짐 — 히어로 카피·브랜드 문구
-- 316-js-typewriter.html  [JS] 썼다 지우는 문구 — 검색창 예시·히어로 슬로건
-- 317-js-countup.html  [JS] 보이면 올라가는 숫자 — 통계·누적 실적 섹션
-- 318-js-odometer.html  [JS] 굴러가는 숫자판 — 방문자·재고 실시간 표시
-- 319-js-confetti-canvas.html  [JS] 캔버스 꽃가루 — 주문 완료·당첨 축하
-- 320-js-particles.html  [JS] 입자 네트워크 — AI·기술 소개 배경
-- 321-js-drag-sort.html  [JS] 끌어서 순서 바꾸기 — 우선순위·장바구니 정렬
-- 322-js-flip-shuffle.html  [JS] FLIP 섞기 — 필터·정렬 결과 재배치
-- 323-js-view-transition.html  [JS] 뷰 전환 — 목록 → 상세 화면 전환
-- 324-js-toast-queue.html  [JS] 쌓이는 알림 — 주문·결제 상태 알림
-- 325-js-swipe-carousel.html  [JS] 밀어 넘기는 캐러셀 — 상품 이미지·배너
+- 306-cap-basic.html  [자막] 기본 하단 자막 — 유튜브·인터뷰·발표 영상
+- 307-cap-box.html  [자막] 반투명 박스 자막 — 밝은 배경 영상, 가독성 우선
+- 308-cap-variety.html  [자막] 예능 자막 — 예능·브이로그 리액션
+- 309-cap-karaoke.html  [자막] 단어 하이라이트 — 쇼츠·릴스 말하는 자막
+- 310-cap-pop.html  [자막] 한 단어씩 크게 — 릴스 훅, 빠른 편집 영상
+- 311-cap-type.html  [자막] 타자 자막 — 튜토리얼, 생각·속마음 자막
+- 312-cap-marker.html  [자막] 형광펜 강조 — 핵심 단어·숫자 강조
+- 313-cap-lower.html  [자막] 이름표(로어서드) — 인터뷰 인물 소개, 발표자 이름
+- 314-cap-dual.html  [자막] 두 줄 번역 자막 — 다국어 영상, 원문 + 번역
+- 315-cap-bubble.html  [자막] 말풍선 자막 — 화자 구분, 대화 장면
+- 316-cap-title.html  [자막] 상단 제목 바 — 쇼츠 고정 제목, 영상 주제
+- 317-cap-shake.html  [자막] 흔들림 강조 — 놀람·경고 리액션 자막
+- 318-cap-neon.html  [자막] 네온 자막 — 밤 장면, 음악·감성 영상
+- 319-js-scroll-reveal.html  [JS] 스크롤 등장 — 목록·섹션이 화면에 들어올 때
+- 320-js-scroll-progress.html  [JS] 읽기 진행 바 — 긴 글·약관·상세 페이지
+- 321-js-sticky-shrink.html  [JS] 줄어드는 헤더 — 스크롤 시 상단 헤더 축소
+- 322-js-cursor.html  [JS] 따라오는 커서 — 포트폴리오·브랜드 사이트
+- 323-js-trail.html  [JS] 마우스 꼬리 — 이벤트 페이지 장식
+- 324-js-magnet.html  [JS] 자석 버튼 — 핵심 CTA
+- 325-js-tilt.html  [JS] 따라 기우는 카드 — 멤버십·상품 카드
+- 326-js-spotlight.html  [JS] 따라오는 조명 — 어두운 히어로·이벤트 배너
+- 327-js-ripple-pos.html  [JS] 누른 자리 물결 — 버튼·리스트 터치 반응
+- 328-js-scramble.html  [JS] 글자 뒤섞였다 맞춰짐 — 히어로 카피·브랜드 문구
+- 329-js-typewriter.html  [JS] 썼다 지우는 문구 — 검색창 예시·히어로 슬로건
+- 330-js-countup.html  [JS] 보이면 올라가는 숫자 — 통계·누적 실적 섹션
+- 331-js-odometer.html  [JS] 굴러가는 숫자판 — 방문자·재고 실시간 표시
+- 332-js-confetti-canvas.html  [JS] 캔버스 꽃가루 — 주문 완료·당첨 축하
+- 333-js-particles.html  [JS] 입자 네트워크 — AI·기술 소개 배경
+- 334-js-drag-sort.html  [JS] 끌어서 순서 바꾸기 — 우선순위·장바구니 정렬
+- 335-js-flip-shuffle.html  [JS] FLIP 섞기 — 필터·정렬 결과 재배치
+- 336-js-view-transition.html  [JS] 뷰 전환 — 목록 → 상세 화면 전환
+- 337-js-toast-queue.html  [JS] 쌓이는 알림 — 주문·결제 상태 알림
+- 338-js-swipe-carousel.html  [JS] 밀어 넘기는 캐러셀 — 상품 이미지·배너

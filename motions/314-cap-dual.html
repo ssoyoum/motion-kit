@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>두 줄 번역 자막</title>
+<style>
+/* 색은 아래 변수만 바꾸면 됩니다 */
+:root { --mk-accent:#2F5BFF;--mk-on-accent:#fff;--mk-ink:#1B1E26;--mk-on-ink:#fff;--mk-ink-soft:#8A90A0;--mk-bubble:#E3E7F0;--mk-danger:#E5484D;--mk-success:#1F9D55;--mk-skel-a:#E0E4EC;--mk-skel-b:#F4F5F8;--mk-warn:#D99A00;--mk-surface:#fff;--mk-line:#DCE0EA;--mk-stage:#ECEEF4; }
+@media (prefers-color-scheme: dark) { :root { --mk-accent:#7B96FF;--mk-on-accent:#0E1015;--mk-ink:#E8EAF0;--mk-on-ink:#11131A;--mk-ink-soft:#8C93A5;--mk-bubble:#2A2F3D;--mk-danger:#FF6B70;--mk-success:#3DD68C;--mk-skel-a:#242938;--mk-skel-b:#313849;--mk-warn:#F5C04A;--mk-surface:#161922;--mk-line:#2A2F3C;--mk-stage:#1D212C; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--mk-stage); color: var(--mk-ink); font-family: system-ui, sans-serif; }
+
+/* 두 줄 번역 자막 · 3s · 원문 굵게 · 번역 작게 0.15s 뒤 */
+.mk-cap-dual { position: relative; width: 224px; height: 126px; border-radius: 10px; overflow: hidden; background: radial-gradient(circle at 70% 30%, #5B6C8F 0, transparent 55%), linear-gradient(160deg, #2B3550, #12161F 70%); font-family: system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+.mk-cap-dual p { position: absolute; left: 0; right: 0; bottom: 10px; margin: 0; display: grid; gap: 2px; justify-items: center; text-align: center; }
+.mk-cap-dual b, .mk-cap-dual span { animation: mk-cap-dual 3s ease-out infinite; }
+.mk-cap-dual b { color: #fff; font: 700 13px/1.3 system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; text-shadow: -1.5px -1.5px 0 #000, 1.5px -1.5px 0 #000, -1.5px 1.5px 0 #000, 1.5px 1.5px 0 #000, 0 2px 4px rgba(0, 0, 0, .6); }
+.mk-cap-dual span { color: #FFE58A; font: 500 11px/1.3 system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; text-shadow: 0 1px 3px #000; animation-delay: .15s; }
+@keyframes mk-cap-dual { 0% { opacity: 0; transform: translateY(4px); } 10%, 88% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+</style>
+</head>
+<body>
+<div class="mk-cap-dual"><p><b>계약서를 다시 확인해 주세요</b><span>Please check the contract again</span></p></div>
+</body>
+</html>
