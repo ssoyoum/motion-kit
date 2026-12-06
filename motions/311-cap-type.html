@@ -12,7 +12,7 @@
 body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--mk-stage); color: var(--mk-ink); font-family: system-ui, sans-serif; }
 
 /* 타자 자막 · 3s · steps(14) · 커서 0.6s 깜빡 */
-.mk-cap-type { position: relative; width: 224px; height: 126px; border-radius: 10px; overflow: hidden; background: radial-gradient(circle at 70% 30%, #5B6C8F 0, transparent 55%), linear-gradient(160deg, #2B3550, #12161F 70%); font-family: system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+.mk-cap-type { position: relative; width: 224px; height: 126px; border-radius: 10px; overflow: hidden; background: radial-gradient(circle at 70% 30%, #5B6C8F 0, transparent 55%), linear-gradient(160deg, #2B3550, #12161F 70%); font-family: var(--mk-cap-font, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif); }
 .mk-cap-type p { position: absolute; left: 0; right: 0; bottom: 14px; margin: 0; text-align: center; }
 .mk-cap-type span { display: inline-block; overflow: hidden; white-space: nowrap; vertical-align: bottom; max-width: 0; padding-right: 3px; border-right: 2px solid #fff; color: #fff; font: 600 13px/1.4 ui-monospace, Menlo, monospace; text-shadow: -1.5px -1.5px 0 #000, 1.5px -1.5px 0 #000, -1.5px 1.5px 0 #000, 1.5px 1.5px 0 #000, 0 2px 4px rgba(0, 0, 0, .6); animation: mk-cap-type 3s steps(14) infinite, mk-cap-type-c .6s step-end infinite; }
 @keyframes mk-cap-type { 0% { max-width: 0; } 60%, 100% { max-width: 200px; } }

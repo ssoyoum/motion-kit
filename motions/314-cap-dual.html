@@ -12,11 +12,11 @@
 body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--mk-stage); color: var(--mk-ink); font-family: system-ui, sans-serif; }
 
 /* 두 줄 번역 자막 · 3s · 원문 굵게 · 번역 작게 0.15s 뒤 */
-.mk-cap-dual { position: relative; width: 224px; height: 126px; border-radius: 10px; overflow: hidden; background: radial-gradient(circle at 70% 30%, #5B6C8F 0, transparent 55%), linear-gradient(160deg, #2B3550, #12161F 70%); font-family: system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+.mk-cap-dual { position: relative; width: 224px; height: 126px; border-radius: 10px; overflow: hidden; background: radial-gradient(circle at 70% 30%, #5B6C8F 0, transparent 55%), linear-gradient(160deg, #2B3550, #12161F 70%); font-family: var(--mk-cap-font, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif); }
 .mk-cap-dual p { position: absolute; left: 0; right: 0; bottom: 10px; margin: 0; display: grid; gap: 2px; justify-items: center; text-align: center; }
 .mk-cap-dual b, .mk-cap-dual span { animation: mk-cap-dual 3s ease-out infinite; }
-.mk-cap-dual b { color: #fff; font: 700 13px/1.3 system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; text-shadow: -1.5px -1.5px 0 #000, 1.5px -1.5px 0 #000, -1.5px 1.5px 0 #000, 1.5px 1.5px 0 #000, 0 2px 4px rgba(0, 0, 0, .6); }
-.mk-cap-dual span { color: #FFE58A; font: 500 11px/1.3 system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; text-shadow: 0 1px 3px #000; animation-delay: .15s; }
+.mk-cap-dual b { color: #fff; font: 700 13px/1.3 var(--mk-cap-font, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif); text-shadow: -1.5px -1.5px 0 #000, 1.5px -1.5px 0 #000, -1.5px 1.5px 0 #000, 1.5px 1.5px 0 #000, 0 2px 4px rgba(0, 0, 0, .6); }
+.mk-cap-dual span { color: #FFE58A; font: 500 11px/1.3 var(--mk-cap-font, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif); text-shadow: 0 1px 3px #000; animation-delay: .15s; }
 @keyframes mk-cap-dual { 0% { opacity: 0; transform: translateY(4px); } 10%, 88% { opacity: 1; transform: none; } 100% { opacity: 0; } }
 </style>
 </head>

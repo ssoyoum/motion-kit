@@ -12,8 +12,8 @@
 body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--mk-stage); color: var(--mk-ink); font-family: system-ui, sans-serif; }
 
 /* 흔들림 강조 · 1.6s 중 0.4s만 흔듦 · ±3px · 빨간 글자 */
-.mk-cap-shake { position: relative; width: 224px; height: 126px; border-radius: 10px; overflow: hidden; background: radial-gradient(circle at 70% 30%, #5B6C8F 0, transparent 55%), linear-gradient(160deg, #2B3550, #12161F 70%); font-family: system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
-.mk-cap-shake b { position: absolute; left: 50%; bottom: 16px; color: #FF4D55; font: 900 20px/1 system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; -webkit-text-stroke: 4px #fff; paint-order: stroke fill; white-space: nowrap; transform: translateX(-50%); animation: mk-cap-shake 1.6s infinite; }
+.mk-cap-shake { position: relative; width: 224px; height: 126px; border-radius: 10px; overflow: hidden; background: radial-gradient(circle at 70% 30%, #5B6C8F 0, transparent 55%), linear-gradient(160deg, #2B3550, #12161F 70%); font-family: var(--mk-cap-font, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif); }
+.mk-cap-shake b { position: absolute; left: 50%; bottom: 16px; color: #FF4D55; font: 900 20px/1 var(--mk-cap-font, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif); -webkit-text-stroke: 4px #fff; paint-order: stroke fill; white-space: nowrap; transform: translateX(-50%); animation: mk-cap-shake 1.6s infinite; }
 @keyframes mk-cap-shake { 0%, 25%, 100% { transform: translateX(-50%); } 5% { transform: translate(calc(-50% - 3px), 1px) rotate(-2deg); } 10% { transform: translate(calc(-50% + 3px), -1px) rotate(2deg); } 15% { transform: translate(calc(-50% - 2px), 0) rotate(-1deg); } 20% { transform: translate(calc(-50% + 2px), 1px) rotate(1deg); } }
 </style>
 </head>

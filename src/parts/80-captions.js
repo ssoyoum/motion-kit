@@ -2,7 +2,8 @@
 // 영상(릴스·쇼츠·유튜브·발표 영상)에 얹는 자막 스타일. 미리보기는 16:9 가짜 화면 위에 자막을 올렸다.
 // 화면(.mk-cap-* 의 배경)은 예시일 뿐이니 실제로는 영상 위에 자막 요소만 position: absolute 로 얹어 쓴다.
 (() => {
-const FONT = "system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif";
+// 글꼴은 --mk-cap-font 하나로 바꾼다. 무료 글꼴은 '자막 글꼴' 분류와 docs/자막-글꼴.md 참고.
+const FONT = "var(--mk-cap-font, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif)";
 // 영상 장면 대신 쓰는 어두운 배경. 테마와 상관없이 영상은 늘 어둡게 둔다.
 const scene = (id, extra = "") => `.mk-${id} { position: relative; width: 224px; height: 126px; border-radius: 10px; overflow: hidden; background: radial-gradient(circle at 70% 30%, #5B6C8F 0, transparent 55%), linear-gradient(160deg, #2B3550, #12161F 70%); font-family: ${FONT}; ${extra}}`;
 const OUT = "-1.5px -1.5px 0 #000, 1.5px -1.5px 0 #000, -1.5px 1.5px 0 #000, 1.5px 1.5px 0 #000, 0 2px 4px rgba(0, 0, 0, .6)";

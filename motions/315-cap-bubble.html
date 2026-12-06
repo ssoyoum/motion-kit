@@ -12,8 +12,8 @@
 body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--mk-stage); color: var(--mk-ink); font-family: system-ui, sans-serif; }
 
 /* 말풍선 자막 · 3.2s · 꼬리 달린 풍선 · 좌우 번갈아 */
-.mk-cap-bubble { position: relative; width: 224px; height: 126px; border-radius: 10px; overflow: hidden; background: radial-gradient(circle at 70% 30%, #5B6C8F 0, transparent 55%), linear-gradient(160deg, #2B3550, #12161F 70%); font-family: system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
-.mk-cap-bubble p { position: absolute; bottom: 16px; margin: 0; white-space: nowrap; padding: 6px 10px; border-radius: 12px; font: 600 12px/1.35 system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; opacity: 0; animation: mk-cap-bubble 6.4s cubic-bezier(.34, 1.56, .64, 1) infinite; }
+.mk-cap-bubble { position: relative; width: 224px; height: 126px; border-radius: 10px; overflow: hidden; background: radial-gradient(circle at 70% 30%, #5B6C8F 0, transparent 55%), linear-gradient(160deg, #2B3550, #12161F 70%); font-family: var(--mk-cap-font, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif); }
+.mk-cap-bubble p { position: absolute; bottom: 16px; margin: 0; white-space: nowrap; padding: 6px 10px; border-radius: 12px; font: 600 12px/1.35 var(--mk-cap-font, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif); opacity: 0; animation: mk-cap-bubble 6.4s cubic-bezier(.34, 1.56, .64, 1) infinite; }
 .mk-cap-bubble .l { left: 12px; background: #fff; color: #1B1E26; border-bottom-left-radius: 3px; transform-origin: 0 100%; }
 .mk-cap-bubble .r { right: 12px; background: var(--mk-accent, #2F5BFF); color: #fff; border-bottom-right-radius: 3px; transform-origin: 100% 100%; animation-delay: 3.2s; }
 @keyframes mk-cap-bubble { 0% { opacity: 0; transform: scale(.6); } 5%, 45% { opacity: 1; transform: none; } 50%, 100% { opacity: 0; transform: none; } }
